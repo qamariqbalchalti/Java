@@ -1,0 +1,15 @@
+Booking Number: 98360
+Booking confirmed for Hunza Valley Escape (5 Days / 4 Nights) to Hunza
+Customer Name: Qamar Iqbal, Contact: 03119797847
+Credit Card: 123 456 789 122
+
+Booking Number: 90095
+Booking confirmed for Hunza Valley Escape (5 Days / 4 Nights) to Hunza
+Customer Name: qamar, Contact: 03119797847
+Credit Card: 1234567890123
+
+Booking Number: 24230
+Booking confirmed for Fairy Meadows Trek (6 Days / 5 Nights) to Raikot
+Customer Name: 2, Contact: 23442343333
+Credit Card: 1233443322331
+
